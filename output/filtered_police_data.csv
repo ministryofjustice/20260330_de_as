@@ -1,0 +1,106 @@
+category,location_type,location,context,outcome_status_category,outcome_status_date,persistent_id,id,location_subtype,month
+public-order,,,,Court result unavailable,2024-09,4118d2f469c00a89f2c8cb28da36243a9fb5799ba441cda678f244a85d30b696,117345855,,2024-03
+public-order,,,,Court result unavailable,2025-01,be0eaf1c7f36ff24564d26d59e151bb2f0da171587ac24a584ddee3dfc281165,117347447,,2024-03
+public-order,,,,Unable to prosecute suspect,2024-03,4455e84f5c41bab1c0d0afa223e6b96c329bb5376b32c9935eafc6c451a6b566,117344401,,2024-03
+public-order,,,,Unable to prosecute suspect,2024-04,71493a6377fafa526e4e00dafb355022f34e64ae53a3a9f200f8c3b3d275f031,117352174,,2024-03
+public-order,,,,Unable to prosecute suspect,2025-05,6892dcd8b5023dcad540780748701361997923c7b24ae4e1aea2fdc8f6b02368,117345915,,2024-03
+public-order,,,,Unable to prosecute suspect,2024-03,32018c0c11ec6f022a1060e43acdcaa1ade04c9efc4f894bbeb849f10d9038c5,117349414,,2024-03
+public-order,,,,Unable to prosecute suspect,2024-03,bd2b3e93e115d634b464483d8666ce34197f6b948423c4e5daeb864a725295dc,117352294,,2024-03
+public-order,,,,Unable to prosecute suspect,2024-06,abcfb09ea84fa73a5c2a0ab8df94f40dd2fdc5bcdb1758a53a365f3e8c190e7d,117353950,,2024-03
+public-order,,,,Court result unavailable,2025-02,b214e10ead5a6695e76d91d8f02aa568ec366e94b0d7d0d7378be696a02ee8ce,117351892,,2024-03
+public-order,,,,Unable to prosecute suspect,2024-03,40bbddb78e69a52ed60287127a6c5195965104339c13c8fcec55e228bf4eace1,117355033,,2024-03
+public-order,,,,Court result unavailable,2025-06,cd4307e893c2bd1ef52c78ad30d8c6576a4f09305524351e1262f5e0bb51b136,117352865,,2024-03
+public-order,,,,Unable to prosecute suspect,2024-05,030d91a505ec86d82617853f6a8e8742f34aa2b1f27839f2bf11962b94dc7221,117352501,,2024-03
+violent-crime,,,,Unable to prosecute suspect,2024-04,2cbd6d9595d848615d3b4f8836bdfa294dcbe34c60ce1061d0f81e21cf4f2dda,117354151,,2024-03
+violent-crime,,,,Court result unavailable,2024-12,789f92316c38cfe45158ba1c0d59d03cf2d4aaa6cf078cf456f38f4a3a8262cf,117354585,,2024-03
+violent-crime,,,,Court result unavailable,2024-12,381fa6a9eab538e0fa7694a36551b8714a8948bd33755d994d1da856e0c55992,117354596,,2024-03
+violent-crime,,,,Unable to prosecute suspect,2024-04,f3e4b683f7593f4017141133301213120d534378a8d2bb0a1a3116ac945ed965,117355139,,2024-03
+violent-crime,,,,Unable to prosecute suspect,2024-05,cba078fe79ba1aef534b7f3048d0d15d059ce95f767954ca6dde2a600eee4bf7,117353718,,2024-03
+violent-crime,,,,Unable to prosecute suspect,2024-04,c47fe778f5fcd4b88202468e4b7e9bf0152fe7c0b385cfefdee687e22ebaae94,117358346,,2024-03
+violent-crime,,,,Unable to prosecute suspect,2024-03,6859df246fa910b3023e3bcbb93737a440fc013598ca6dee7b77236acf3f49d9,117350859,,2024-03
+violent-crime,,,,Unable to prosecute suspect,2024-03,3ac2ba9f9e06ec9b5119a38f8d10ba5162def3e93ec08f3ff9bfca2cb63181d8,117351593,,2024-03
+violent-crime,,,,Unable to prosecute suspect,2024-04,398e3e4cde52eeebb42dedeef4aa0403585c950301b35d59af04816c1d973861,117357131,,2024-03
+violent-crime,,,,Unable to prosecute suspect,2024-04,fbfac4fea28c3d82b5e878735ee113f77d6ee91e6c7ea3c342d88b5f9a0ef92e,117356174,,2024-03
+violent-crime,,,,Unable to prosecute suspect,2024-03,223cfda53df217617e9105f8e4b0135005c016c988c69ee103c56e20a67ff684,117356002,,2024-03
+violent-crime,,,,Unable to prosecute suspect,2024-04,dc02a8aa37cf74779eaabf688ff626a795a041e1766c1a2713cb354368bf2859,117344882,,2024-03
+violent-crime,,,,Unable to prosecute suspect,2024-03,e597c7163ff492a618b45aac5594f9978c34d1f776050c5a62868989e13dcce1,117358839,,2024-03
+violent-crime,,,,Unable to prosecute suspect,2024-04,745f7f3cd3a8b4f0a90a24eefd895370772d10b1fa3e1b80dbccf01acb97c842,117357470,,2024-03
+violent-crime,,,,Unable to prosecute suspect,2024-04,cb86077a8144dd470c25f7cb72be19aefcb40bb7b4470247f2c6ebb6e564659e,117354155,,2024-03
+violent-crime,,,,Unable to prosecute suspect,2024-04,b3962917ce4a64c238b15e3633511b3b41b5df1c8d9039b3d318c934b34ad71b,117354156,,2024-03
+violent-crime,,,,Unable to prosecute suspect,2024-07,28e8552467051b3dc4c3439e54e6ff457f385607fa4f4dfceb51983585dfaa6a,117354387,,2024-03
+violent-crime,,,,Unable to prosecute suspect,2024-04,be95ee377b324a5b5f49619b0419d2efa06e4284aae932ef79d7ffdcb68c6b9f,117351990,,2024-03
+violent-crime,,,,Unable to prosecute suspect,2024-05,1ab51ad4ee575c651fd9a065cc6c580a5c221306db73abe877c3cf412d01d527,117358312,,2024-03
+violent-crime,,,,Court result unavailable,2024-09,0c808e5ab25009a6fb6a69a9992edf85ba256c508ce7ec7691cc147f6e7d3f8e,117351375,,2024-03
+violent-crime,,,,Unable to prosecute suspect,2024-06,ef6b0bdaa46298aee70b92a56e8c2feb7ab74203760894ec572f7eeedbbb5875,117358338,,2024-03
+violent-crime,,,,Unable to prosecute suspect,2024-04,0c81c0fd49ca880ffde72c5c989842a84da6d3cf05c4b62a33454ac8611d8f28,117357583,,2024-03
+violent-crime,,,,Unable to prosecute suspect,2024-04,40030e48826fb69c4f4186bc8e108076f681d4ec118fb3ca349304ff58e052e6,117351106,,2024-03
+violent-crime,,,,Unable to prosecute suspect,2024-04,72e5e5062deda3b351a4f8d6ab58b081078a0ee8ff541bb319e4c04361962b64,117350317,,2024-03
+violent-crime,,,,Unable to prosecute suspect,2024-03,b1cd2548cbe98a5bd506f1e6cbfc79904e09922ce4bcf35a598c341df4db071e,117351590,,2024-03
+violent-crime,,,,Unable to prosecute suspect,2024-04,ab05b34ee8d34ed425ce46f87e2df6aec45327db2df0de074780b66f005843cc,117357590,,2024-03
+violent-crime,,,,Unable to prosecute suspect,2024-12,77afd361466080914760e7caf4c0f383508b50ed95e150385baaf80829b8410d,117350229,,2024-03
+violent-crime,,,,Unable to prosecute suspect,2024-05,47248dcf4f8770c82655de9c06d03db6c0ad8b13d784267f2f5133eda467af61,117357733,,2024-03
+violent-crime,,,,Unable to prosecute suspect,2024-03,13abca59b578e96aa2d2488695e1aa2dac21e732235be0fc1f011bf2c4e7ec2e,117350902,,2024-03
+violent-crime,,,,Court result unavailable,2024-12,201f0147c7aa18b16228d8827981a9233f5f7a1961d12321d7e770d89cb93d47,117359657,,2024-03
+violent-crime,,,,Unable to prosecute suspect,2024-03,ac6435a5c56b163f088b7e59ba1762751e708c9f96d23ce5f1d2ad36eaeef1a5,117350004,,2024-03
+violent-crime,,,,Unable to prosecute suspect,2024-05,55e528ad1f95d27c406183e7907daf50a7b578200378f0e173ad2a108b97bbe6,117349259,,2024-03
+violent-crime,,,,Unable to prosecute suspect,2024-04,f7c6ca612ded78352c8ee6047ed3ace9a9327b2c202ff9edc810a8cea3684315,117359369,,2024-03
+violent-crime,,,,Court result unavailable,2025-01,bb44a44fa5791ba12d8671e3a9257a7de195e01e9bc72c825ece733462f7defe,117347908,,2024-03
+violent-crime,,,,Unable to prosecute suspect,2024-03,49497ad69c0a293f86da1cf16468d1d99199b74127875c90f687a5e634a98af8,117347586,,2024-03
+violent-crime,,,,Unable to prosecute suspect,2024-03,1ae8f97ac654cfd5161f2c920072d6199f104cbda2c25b3eac3516006a2a2f36,117347333,,2024-03
+violent-crime,,,,Unable to prosecute suspect,2024-06,077a55e51fb7d74e327e5cb8b5d02959823cf7ac21674fcbeda958eb6e0d0369,117356848,,2024-03
+violent-crime,,,,Unable to prosecute suspect,2024-04,aa1511e3a158d5a1acfd434cfa23540572d9012978a6f3764659b85611cda499,117355237,,2024-03
+violent-crime,,,,Court result unavailable,2025-04,8b8ccf187fd6c79992e0d76a2bc75bc09c2861d415a245508c3c3bcc76e3fa57,117353332,,2024-03
+violent-crime,,,,Unable to prosecute suspect,2024-03,fafdce9591caf1e5ebaa0a5c0cfdd58cccc6a10931bd53cc3c345dc27f5c1e88,117348061,,2024-03
+violent-crime,,,,Unable to prosecute suspect,2024-03,9b5c8a677ecad81b931fcd4f52db85c0ea9231e76ae7f04dcc5a05b2eb2c8eb7,117352798,,2024-03
+violent-crime,,,,Unable to prosecute suspect,2024-05,bd98b4b771433152790151cf13da09a08a227434582491f6ff9baeb9488ca8b0,117352183,,2024-03
+violent-crime,,,,Unable to prosecute suspect,2024-03,e5b5e93d669aa7aa947359e3bd7a3de98f16e768fe987eca33862fbd23ec8172,117351401,,2024-03
+violent-crime,,,,Unable to prosecute suspect,2024-03,3e405d34711255ec1cb20fa1e736859258f2672788eb9ffdcbd1757c0c3902c1,117346358,,2024-03
+violent-crime,,,,Unable to prosecute suspect,2025-01,ed281240831f52a50cdebab4e112c1ac052059cd7a2a978b5a278bdb5d4e94d7,117355420,,2024-03
+violent-crime,,,,Unable to prosecute suspect,2024-03,320a601dc81482d24a9775be388bbd61fb032ae8c0bc8128a47198b591c3aa3c,117346317,,2024-03
+violent-crime,,,,Court result unavailable,2024-12,17966b8dcde23e49b9a2685fbad569a9e5fc980fe0c861394316f0f1ca5830c3,117359660,,2024-03
+violent-crime,,,,Unable to prosecute suspect,2024-03,51f11d05a150a85b8810e247e32e51c303a648921513f45a61fd00efc6680691,117346250,,2024-03
+violent-crime,,,,Court result unavailable,2025-04,239b78d69da9c5dffc8b1bd52e93447699b5a99fe37686f0e0f5dad949649a23,117356781,,2024-03
+violent-crime,,,,Unable to prosecute suspect,2024-05,3d1bef29897369a537ee7d11fe9398b0767f0b100b749a774ef40b750ebf60e5,117356776,,2024-03
+violent-crime,,,,Unable to prosecute suspect,2024-10,0a26fe92911bfac7e542bf2b1ae64bda64e760c8313b1ba76d20de1503b1b013,117347894,,2024-03
+violent-crime,,,,Unable to prosecute suspect,2024-05,f2509d53939e07589907881c07ff4668ffb0c04e2e8275eaa4ae735614902c68,117356248,,2024-03
+violent-crime,,,,Unable to prosecute suspect,2024-04,af7d2eb40c89879f60ec19130ed8d77ca9cead0a7fe757769741159363238a65,117356058,,2024-03
+violent-crime,,,,Unable to prosecute suspect,2024-04,5253745ff8ecb16bbe58dc5bd849b606bc1928c9c336d87e9e36e31adeabc986,117347065,,2024-03
+violent-crime,,,,Unable to prosecute suspect,2024-04,e5aa2ff60f9f63d22dda3ca5275bae3ea4dd7c64c256029edff49cb0d617f6b3,117356049,,2024-03
+violent-crime,,,,Unable to prosecute suspect,2024-04,7b050044cefa63d799227183e6c6f05a2be2789a7826509f1f6cce487d2cddaf,117356043,,2024-03
+violent-crime,,,,Unable to prosecute suspect,2024-04,359a94951451a5455504ee699a0614fa909b83d286a764570d1c83c52899015b,117355980,,2024-03
+violent-crime,,,,Unable to prosecute suspect,2024-03,450f6c2243a691cc6bf27aec21566b8258087a9e95f4c1331c06ac5ef6d31e13,117345598,,2024-03
+violent-crime,,,,Unable to prosecute suspect,2024-04,2b8e13ecb959f9295419ecce4a76653c9ce68b1e74477da30ee1f65550f345bd,117359523,,2024-03
+violent-crime,,,,Unable to prosecute suspect,2024-03,b522ac6c1634d2898c2d965f1aaa232c9af031202db054649ba49ba43e398870,117344573,,2024-03
+violent-crime,,,,Unable to prosecute suspect,2024-04,ba34c6dcd3005dfc89e05d4df15f385f067f17a413d1822f368ad93671e052d5,117344449,,2024-03
+violent-crime,,,,Unable to prosecute suspect,2024-03,6c1063c57f4717bee11e6dc05aaded18f39e877d86b0350f0f8ea01bb2d66f22,117344422,,2024-03
+violent-crime,,,,Court result unavailable,2024-10,1d5633121a85b0d05b7e2ba6d5a79745b529219bc9e9f1509db64ebf2b71a9d0,117357868,,2024-03
+violent-crime,,,,Unable to prosecute suspect,2024-10,57131a51973a39a07c9d62cf5ece69f778775dd08e6c745c3411c42969d1589e,117356785,,2024-03
+violent-crime,,,,Unable to prosecute suspect,2024-05,a9b38252edb4b76cf98b65453da132f1733a53dc08f014aec02d37da832af4f8,117355963,,2024-03
+violent-crime,,,,Unable to prosecute suspect,2024-07,4c5e3a95cfdf025a05a7d5c890a87eae41c5813e2ae570cd4c7d8021e7d03abf,117344547,,2024-03
+violent-crime,,,,Unable to prosecute suspect,2024-05,f7f942cae6282fd5dab25088969bdc073e7ab3483e7c152efeb59c4bb42b3352,117344217,,2024-03
+violent-crime,,,,Unable to prosecute suspect,2024-05,a968eb1f9f7f87b73488966b826bac74df8400d8b003b5ec866e1b5acff6a1ea,117344234,,2024-03
+violent-crime,,,,Unable to prosecute suspect,2024-03,2f555d1873d28ef9f757a21b3c1c6b0d9f16a748445fd836cfbc98adcee0005a,117344193,,2024-03
+violent-crime,,,,Unable to prosecute suspect,2024-04,dcda73c555381d26349cc9347490b67ae2d91bcb822c1f32e75aa1132f544cfd,117354500,,2024-03
+violent-crime,,,,Unable to prosecute suspect,2024-04,81440f93f4b8c43df4d2a2e6049ee9fa811f0c5ba97ef2462648f32d8b174c9f,117354221,,2024-03
+violent-crime,,,,Unable to prosecute suspect,2024-03,ccf9d523225c73b03dba773d0d743ffecee72fb0d6305f72c176c0a6015536d4,117344569,,2024-03
+violent-crime,,,,Unable to prosecute suspect,2024-03,e7f3feca58c0f43a9112cbcf794ef21adaec728643df5d977ac106ae02c5c0f9,117344640,,2024-03
+violent-crime,,,,Unable to prosecute suspect,2024-04,47ef7fbf5b94f2375535bb8b093ea516549c51d8b81e799aec23c57b82ac9ddf,117352763,,2024-03
+violent-crime,,,,Unable to prosecute suspect,2024-03,ac2bc8d730dcfa22ce749eb1c8019066156ef7061b69def2e13e7a258315a932,117344822,,2024-03
+violent-crime,,,,Unable to prosecute suspect,2024-03,54f3d0afc4ce442883f5874aeec2a9130e16459ea67709b3867660c24ad09b53,117344890,,2024-03
+violent-crime,,,,Unable to prosecute suspect,2024-03,43f736952050659f4f1669f5b9156f03333e4cadc2bac7da5de87eaad805da48,117346330,,2024-03
+violent-crime,,,,Unable to prosecute suspect,2024-03,37770f5494449f152dc3b135822cc8bad3c274bccae821a8908d56916b2888fc,117348563,,2024-03
+violent-crime,,,,Unable to prosecute suspect,2024-04,3b4b8a30daf31043fee3a8c3bbcc72aa96e0428820f3f95920fa8cc7d886c364,117347040,,2024-03
+violent-crime,,,,Unable to prosecute suspect,2024-03,0ce4090d54b2e9c71c9d11bf247b265103134a3f3bd41a194511ba941c6bb5b8,117346560,,2024-03
+violent-crime,,,,Unable to prosecute suspect,2024-03,fe624346538353c88d12ce7cea00839f08922a3904a4fd62bfe70c436849d876,117348737,,2024-03
+violent-crime,,,,Unable to prosecute suspect,2024-06,aa859e3c3322a64132ba419b6372b6056fac656e419af15acb30d2ddd10c2ebe,117346484,,2024-03
+violent-crime,,,,Unable to prosecute suspect,2024-04,73dfddd0d0d70ef75728e3a03d5aa8b1d44d5fc4beaf46841d849473ac7b163b,117359148,,2024-03
+violent-crime,,,,Unable to prosecute suspect,2024-03,1415de526be54c457cdbaa3fc07f48f3fbb8c7b90663578e0aac6cf870dca38d,117349805,,2024-03
+violent-crime,,,,Unable to prosecute suspect,2024-04,1faf39b4f2c02d6b318a3c1caf3897626672e02b59d13ea46e7e7508c1b8845c,117358355,,2024-03
+violent-crime,,,,Unable to prosecute suspect,2024-03,efdd96514d996588bce5019003187d57011a80bf87dcb3106fc8a9c4db85dc2d,117348332,,2024-03
+violent-crime,,,,Unable to prosecute suspect,2024-04,484f866489533f26410ce1fb160db40062658aff2731fbe380461c384ca83766,117358351,,2024-03
+other-crime,,,,Unable to prosecute suspect,2024-07,c4e17d5f8ff7dcd862224c91d0b3ae5535dca023d18fcc9073c425d6c0c2e5e3,117357098,,2024-03
+other-crime,,,,Unable to prosecute suspect,2024-04,af04d359744b85cd60640bd82dc5866a1d88d71318a7d064d7c250b5d924f6b3,117345377,,2024-03
+other-crime,,,,Court result unavailable,2024-11,25983d9ff306cca7b44091a30990c786f037736bd8da551773812b97c2fc9620,117345372,,2024-03
+other-crime,,,,Court result unavailable,2025-08,e02ac257bb357cd8339f4dc84149a5ff8789e5a0d2806047253cfb1367b0d0bd,117349660,,2024-03
+other-crime,,,,Unable to prosecute suspect,2024-03,84443f73db02a7847d8735e53bd6e4f6555ab48553f1a5cf37fa9eda1489e378,117347734,,2024-03
+other-crime,,,,Unable to prosecute suspect,2024-06,ece229b660af55a99ef6f2bf3b2a8e92a5484410a55198f79797d5840cd69cd9,117357929,,2024-03

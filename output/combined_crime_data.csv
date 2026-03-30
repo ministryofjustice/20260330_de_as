@@ -1,0 +1,152 @@
+id,category,severity,outcome_status_category,month,severity_category
+117344193,violent-crime,2.0,Unable to prosecute suspect,2024-03,low
+117344216,violent-crime,2.0,,,low
+117344217,,,Unable to prosecute suspect,2024-03,
+117344234,violent-crime,2.0,Unable to prosecute suspect,2024-03,low
+117344401,,,Unable to prosecute suspect,2024-03,
+117344422,violent-crime,4.0,Unable to prosecute suspect,2024-03,high
+117344449,violent-crime,2.0,Unable to prosecute suspect,2024-03,low
+117344547,violent-crime,4.0,Unable to prosecute suspect,2024-03,high
+117344569,violent-crime,3.0,Unable to prosecute suspect,2024-03,medium
+117344573,,,Unable to prosecute suspect,2024-03,
+117344640,violent-crime,3.0,Unable to prosecute suspect,2024-03,medium
+117344641,public-order,2.0,,,low
+117344680,public-order,4.0,,,high
+117344822,,,Unable to prosecute suspect,2024-03,
+117344882,violent-crime,3.0,Unable to prosecute suspect,2024-03,medium
+117344890,violent-crime,3.0,Unable to prosecute suspect,2024-03,medium
+117345240,violent-crime,4.0,,,high
+117345372,,,Court result unavailable,2024-03,
+117345377,other-crime,4.0,Unable to prosecute suspect,2024-03,high
+117345558,public-order,4.0,,,high
+117345598,violent-crime,2.0,Unable to prosecute suspect,2024-03,low
+117345855,,,Court result unavailable,2024-03,
+117345915,public-order,2.0,Unable to prosecute suspect,2024-03,low
+117346250,,,Unable to prosecute suspect,2024-03,
+117346317,violent-crime,3.0,Unable to prosecute suspect,2024-03,medium
+117346330,violent-crime,4.0,Unable to prosecute suspect,2024-03,high
+117346358,violent-crime,4.0,Unable to prosecute suspect,2024-03,high
+117346484,violent-crime,2.0,Unable to prosecute suspect,2024-03,low
+117346560,,,Unable to prosecute suspect,2024-03,
+117347040,violent-crime,4.0,Unable to prosecute suspect,2024-03,high
+117347053,violent-crime,2.0,,,low
+117347065,violent-crime,2.0,Unable to prosecute suspect,2024-03,low
+117347333,violent-crime,3.0,Unable to prosecute suspect,2024-03,medium
+117347357,violent-crime,2.0,,,low
+117347447,public-order,3.0,Court result unavailable,2024-03,medium
+117347586,,,Unable to prosecute suspect,2024-03,
+117347734,other-crime,2.0,Unable to prosecute suspect,2024-03,low
+117347894,violent-crime,3.0,Unable to prosecute suspect,2024-03,medium
+117347908,violent-crime,4.0,Court result unavailable,2024-03,high
+117347983,public-order,3.0,,,medium
+117348038,public-order,2.0,,,low
+117348061,,,Unable to prosecute suspect,2024-03,
+117348089,public-order,2.0,,,low
+117348332,,,Unable to prosecute suspect,2024-03,
+117348344,violent-crime,3.0,,,medium
+117348563,violent-crime,3.0,Unable to prosecute suspect,2024-03,medium
+117348737,violent-crime,4.0,Unable to prosecute suspect,2024-03,high
+117348786,violent-crime,3.0,,,medium
+117349181,public-order,2.0,,,low
+117349186,violent-crime,2.0,,,low
+117349259,violent-crime,2.0,Unable to prosecute suspect,2024-03,low
+117349285,other-crime,3.0,,,medium
+117349302,public-order,3.0,,,medium
+117349414,,,Unable to prosecute suspect,2024-03,
+117349476,violent-crime,3.0,,,medium
+117349660,other-crime,2.0,Court result unavailable,2024-03,low
+117349805,violent-crime,3.0,Unable to prosecute suspect,2024-03,medium
+117349810,violent-crime,2.0,,,low
+117349812,violent-crime,3.0,,,medium
+117349955,violent-crime,2.0,,,low
+117350004,violent-crime,2.0,Unable to prosecute suspect,2024-03,low
+117350036,violent-crime,3.0,,,medium
+117350229,violent-crime,3.0,Unable to prosecute suspect,2024-03,medium
+117350258,other-crime,4.0,,,high
+117350270,violent-crime,2.0,,,low
+117350317,,,Unable to prosecute suspect,2024-03,
+117350859,violent-crime,2.0,Unable to prosecute suspect,2024-03,low
+117350902,violent-crime,4.0,Unable to prosecute suspect,2024-03,high
+117351106,violent-crime,3.0,Unable to prosecute suspect,2024-03,medium
+117351310,violent-crime,3.0,,,medium
+117351375,,,Court result unavailable,2024-03,
+117351401,violent-crime,3.0,Unable to prosecute suspect,2024-03,medium
+117351590,violent-crime,3.0,Unable to prosecute suspect,2024-03,medium
+117351592,violent-crime,3.0,,,medium
+117351593,violent-crime,2.0,Unable to prosecute suspect,2024-03,low
+117351892,public-order,4.0,Court result unavailable,2024-03,high
+117351990,violent-crime,4.0,Unable to prosecute suspect,2024-03,high
+117352174,public-order,2.0,Unable to prosecute suspect,2024-03,low
+117352183,violent-crime,3.0,Unable to prosecute suspect,2024-03,medium
+117352294,public-order,2.0,Unable to prosecute suspect,2024-03,low
+117352501,public-order,2.0,Unable to prosecute suspect,2024-03,low
+117352504,other-crime,4.0,,,high
+117352540,violent-crime,3.0,,,medium
+117352603,public-order,2.0,,,low
+117352724,public-order,3.0,,,medium
+117352763,violent-crime,4.0,Unable to prosecute suspect,2024-03,high
+117352774,public-order,4.0,,,high
+117352798,violent-crime,3.0,Unable to prosecute suspect,2024-03,medium
+117352832,public-order,2.0,,,low
+117352865,public-order,3.0,Court result unavailable,2024-03,medium
+117353332,violent-crime,4.0,Court result unavailable,2024-03,high
+117353480,public-order,2.0,,,low
+117353538,other-crime,3.0,,,medium
+117353545,violent-crime,3.0,,,medium
+117353718,violent-crime,2.0,Unable to prosecute suspect,2024-03,low
+117353933,violent-crime,4.0,,,high
+117353950,public-order,4.0,Unable to prosecute suspect,2024-03,high
+117354151,violent-crime,4.0,Unable to prosecute suspect,2024-03,high
+117354155,,,Unable to prosecute suspect,2024-03,
+117354156,violent-crime,2.0,Unable to prosecute suspect,2024-03,low
+117354221,violent-crime,3.0,Unable to prosecute suspect,2024-03,medium
+117354387,,,Unable to prosecute suspect,2024-03,
+117354500,violent-crime,4.0,Unable to prosecute suspect,2024-03,high
+117354585,,,Court result unavailable,2024-03,
+117354596,violent-crime,3.0,Court result unavailable,2024-03,medium
+117354797,public-order,2.0,,,low
+117355033,public-order,2.0,Unable to prosecute suspect,2024-03,low
+117355065,public-order,3.0,,,medium
+117355139,violent-crime,2.0,Unable to prosecute suspect,2024-03,low
+117355237,violent-crime,2.0,Unable to prosecute suspect,2024-03,low
+117355420,violent-crime,2.0,Unable to prosecute suspect,2024-03,low
+117355817,violent-crime,4.0,,,high
+117355963,violent-crime,4.0,Unable to prosecute suspect,2024-03,high
+117355980,,,Unable to prosecute suspect,2024-03,
+117356002,violent-crime,4.0,Unable to prosecute suspect,2024-03,high
+117356043,violent-crime,4.0,Unable to prosecute suspect,2024-03,high
+117356049,violent-crime,2.0,Unable to prosecute suspect,2024-03,low
+117356058,violent-crime,4.0,Unable to prosecute suspect,2024-03,high
+117356063,public-order,3.0,,,medium
+117356174,violent-crime,3.0,Unable to prosecute suspect,2024-03,medium
+117356248,violent-crime,4.0,Unable to prosecute suspect,2024-03,high
+117356776,violent-crime,4.0,Unable to prosecute suspect,2024-03,high
+117356781,violent-crime,4.0,Court result unavailable,2024-03,high
+117356785,violent-crime,2.0,Unable to prosecute suspect,2024-03,low
+117356848,violent-crime,4.0,Unable to prosecute suspect,2024-03,high
+117357098,,,Unable to prosecute suspect,2024-03,
+117357131,violent-crime,3.0,Unable to prosecute suspect,2024-03,medium
+117357470,violent-crime,2.0,Unable to prosecute suspect,2024-03,low
+117357494,public-order,2.0,,,low
+117357583,violent-crime,4.0,Unable to prosecute suspect,2024-03,high
+117357590,,,Unable to prosecute suspect,2024-03,
+117357733,violent-crime,4.0,Unable to prosecute suspect,2024-03,high
+117357868,,,Court result unavailable,2024-03,
+117357929,other-crime,4.0,Unable to prosecute suspect,2024-03,high
+117358010,violent-crime,4.0,,,high
+117358161,other-crime,2.0,,,low
+117358312,,,Unable to prosecute suspect,2024-03,
+117358338,,,Unable to prosecute suspect,2024-03,
+117358346,violent-crime,4.0,Unable to prosecute suspect,2024-03,high
+117358351,violent-crime,4.0,Unable to prosecute suspect,2024-03,high
+117358355,violent-crime,2.0,Unable to prosecute suspect,2024-03,low
+117358659,violent-crime,2.0,,,low
+117358833,violent-crime,4.0,,,high
+117358834,violent-crime,2.0,,,low
+117358839,violent-crime,3.0,Unable to prosecute suspect,2024-03,medium
+117358904,violent-crime,3.0,,,medium
+117359148,,,Unable to prosecute suspect,2024-03,
+117359369,violent-crime,4.0,Unable to prosecute suspect,2024-03,high
+117359523,violent-crime,2.0,Unable to prosecute suspect,2024-03,low
+117359657,,,Court result unavailable,2024-03,
+117359660,violent-crime,3.0,Court result unavailable,2024-03,medium

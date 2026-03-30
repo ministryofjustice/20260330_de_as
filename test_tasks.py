@@ -33,7 +33,7 @@ However, please feel free to use any additional open source packages you feel ar
 
 # --------------------------------
 # Task 2: Load and filter CSV data
-# --------------------------------
+# ----------- ---------------------
 
 # A CSV file containing severity ratings for offences committed in Leicestershire
 # has been provided in 'data/crime_severity.csv'.
